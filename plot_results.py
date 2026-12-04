@@ -125,6 +125,7 @@ def auroc_vs_snr(summary, output):
             ax.axhline(clean[model], color=COLORS[model],
                        linestyle="--", alpha=0.5, linewidth=1.3)
         style_axis(ax)
+        ax.invert_xaxis()
         ax.set_title(NOISE_LABELS[noise], fontweight="semibold")
     axes.flat[-1].axis("off")
     handles, labels = axes.flat[0].get_legend_handles_labels()
