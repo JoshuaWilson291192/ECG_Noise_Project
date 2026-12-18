@@ -1,0 +1,25 @@
+{
+  "source": "PTB-XL validation fold 9 only",
+  "method": "Maximise Youden's J = sensitivity + specificity - 1 per class",
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "cnn": {
+    "NORM": 0.45830002427101135,
+    "MI": 0.15385325253009796,
+    "STTC": 0.3028160035610199,
+    "CD": 0.3209340572357178,
+    "HYP": 0.13196375966072083
+  },
+  "resnet": {
+    "NORM": 0.40988993644714355,
+    "MI": 0.29083847999572754,
+    "STTC": 0.2713581621646881,
+    "CD": 0.21776756644248962,
+    "HYP": 0.09380048513412476
+  }
+}

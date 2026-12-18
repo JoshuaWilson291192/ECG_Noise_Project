@@ -1,5 +1,6 @@
-# Virtual environment
+# Virtual environments
 .venv/
+.venv-dml/
 
 # Python cache
 __pycache__/
@@ -8,18 +9,11 @@ __pycache__/
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
 
-# PTB-XL dataset
+# ECG datasets (download separately from PhysioNet)
 data/
 
-
-# Results
-results/
-
-# Environment variables
+# Environment variables and secrets
 .env
-.venv-dml
-
-# Streamlit secrets
 .streamlit/secrets.toml
 
 # System files
